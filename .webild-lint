@@ -1,0 +1,10 @@
+src/components/Layout.tsx
+src/components/sections/about/AboutCentredStatementLogos.tsx
+src/components/sections/contact/ContactDarkFormCardTerminal.tsx
+src/components/sections/faq/FaqLimeAccordion.tsx
+src/components/sections/features/FeaturesExpandCards.tsx
+src/components/sections/footer/FooterNotchReveal.tsx
+src/components/sections/hero/HeroSequenceTyped.tsx
+src/components/sections/metrics/MetricsNotchOdometer.tsx
+src/components/sections/testimonial/TestimonialNotchVideo.tsx
+src/pages/HomePage.tsx

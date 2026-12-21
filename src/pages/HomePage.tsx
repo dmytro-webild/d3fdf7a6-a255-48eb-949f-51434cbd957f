@@ -1,0 +1,236 @@
+import HeroSequenceTyped from "@/components/sections/hero/HeroSequenceTyped";
+import AboutCentredStatementLogos from "@/components/sections/about/AboutCentredStatementLogos";
+import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
+import MetricsNotchOdometer from "@/components/sections/metrics/MetricsNotchOdometer";
+import TestimonialNotchVideo from "@/components/sections/testimonial/TestimonialNotchVideo";
+import FaqLimeAccordion from "@/components/sections/faq/FaqLimeAccordion";
+import ContactDarkFormCardTerminal from "@/components/sections/contact/ContactDarkFormCardTerminal";
+import LoaderNotchSplit from "@/components/loaders/LoaderNotchSplit";
+
+export default function HomePage() {
+  return (
+    <>
+      <LoaderNotchSplit
+        brand="MSMT Independent Mazda Specialist"
+      />
+
+      <div id="home" data-webild-section="HeroSequenceTyped" data-webild-section-id="HeroSequenceTyped-1" data-section="home" data-scene>
+        <HeroSequenceTyped
+          label="Expert Care"
+          title="Mazda Specialist, Delivered to Your Door"
+          lines={[
+            "Mobile Mazda repairs.",
+            "Expert fault finding.",
+            "Service at your door."
+          ]}
+          primaryButton={{
+            text: "Book an Appointment",
+            href: "#contact"
+          }}
+          secondaryButton={{
+            text: "Call Now",
+            href: "tel:+447911123456"
+          }}
+          imageSrc="https://img.b2bpic.net/free-photo/mechanic-working-shop-car_23-2150169958.jpg"
+          imageAlt="mechanic cleaning engine cover"
+          introDelay={2.1}
+          scrollHint="Scroll to explore"
+        />
+      </div>
+
+      <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
+        <AboutCentredStatementLogos
+          label="About MSMT"
+          title="Independent Mazda Specialists with Years of Experience"
+          items={[
+            {
+              name: "OEM Diagnostics"
+            },
+            {
+              name: "Genuine Parts"
+            },
+            {
+              name: "Skyactiv Tech"
+            },
+            {
+              name: "Mobile Repairs"
+            },
+            {
+              name: "Digital Record"
+            }
+          ]}
+        />
+      </div>
+
+      <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
+        <FeaturesExpandCards
+          label="Our Services"
+          title="Comprehensive Mazda Solutions"
+          description="Mobile service built for your busy schedule."
+          items={[
+            {
+              label: "Diagnostics",
+              title: "Engine Diagnostics",
+              description: "Full electronic scan and performance check delivered directly to your location.",
+              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
+              imageAlt: "Focused manly woman is doing car diagnostic with computer help at auto service.",
+              cta: {
+                text: "Book service",
+                href: "#contact"
+              }
+            },
+            {
+              label: "Servicing",
+              title: "Regular Servicing",
+              description: "Manufacturer-spec interval service using genuine Mazda parts and approved oils.",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
+              imageAlt: "Car being taking care of in workshop",
+              cta: {
+                text: "Book service",
+                href: "#contact"
+              }
+            },
+            {
+              label: "Brakes",
+              title: "Brake Systems",
+              description: "Expert pad replacement, disc fitting, and complete brake fluid service on-site.",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26910.jpg",
+              imageAlt: "Mechanic changing brake discs in car service",
+              cta: {
+                text: "Book service",
+                href: "#contact"
+              }
+            },
+            {
+              label: "Electrical",
+              title: "Electrical Repairs",
+              description: "Advanced electronic fault finding, battery testing, and wiring troubleshooting.",
+              imageSrc: "https://img.b2bpic.net/free-photo/composition-with-digital-tablet-electrician-work-items_169016-24255.jpg",
+              imageAlt: "Composition with digital tablet and electrician work items",
+              cta: {
+                text: "Book service",
+                href: "#contact"
+              }
+            }
+          ]}
+        />
+      </div>
+
+      <div id="metrics-notch-odometer" data-webild-section="MetricsNotchOdometer" data-webild-section-id="MetricsNotchOdometer-1" data-section="metrics-notch-odometer">
+        <MetricsNotchOdometer
+          label="Our Impact"
+          title="Trusted by Local Drivers"
+          context="Reliable mobile service statistics across our local area."
+          items={[
+            {
+              value: 15,
+              suffix: "+",
+              label: "Years of Mazda expertise"
+            },
+            {
+              value: 2,
+              suffix: "k+",
+              label: "Cars serviced locally"
+            },
+            {
+              value: 99,
+              suffix: "%",
+              label: "Customer satisfaction rate"
+            }
+          ]}
+          ariaLabel="MSMT key metrics and statistics"
+        />
+      </div>
+
+      <div id="testimonial-notch-video-1" data-webild-section="TestimonialNotchVideo" data-webild-section-id="TestimonialNotchVideo-1" data-section="testimonial-notch-video-1">
+        <TestimonialNotchVideo
+          label="Customer Voice"
+          quote="The mobile service saved me a day at the dealership. Fantastic results."
+          name="Sarah L."
+          role="CX-5 Owner"
+          company="Mazda Owner"
+          avatarSrc="https://img.b2bpic.net/free-photo/beautiful-young-woman-driving-her-new-car-sunset-woman-car-close-up-portrait-pleasant-looking-female-with-glad-positive-expression-woman-casual-wear-driving-car_657921-581.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/mechanic-explaining-quotation-customer_1170-1560.jpg"
+          imageAlt="Mechanic explaining quotation to a customer"
+        />
+      </div>
+
+      <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
+        <FaqLimeAccordion
+          label="Common Questions"
+          title="Everything You Need to Know"
+          description="Questions about our mobile Mazda repair and diagnostic services."
+          contactLabel="Still Have Questions?"
+          contactTitle="Speak directly with our independent Mazda specialist."
+          contactButton={{
+            text: "Get in Touch",
+            href: "#contact"
+          }}
+          items={[
+            {
+              title: "Are you mobile?",
+              description: "Yes, we bring our fully-equipped workshop to you."
+            },
+            {
+              title: "What models do you cover?",
+              description: "We specialize in all modern Mazda passenger and SUV models."
+            },
+            {
+              title: "How do I book a mobile Mazda repair?",
+              description: "Call our team directly or submit an inquiry using our online contact form to arrange a visit at your location."
+            },
+            {
+              title: "Do you use specialized Mazda diagnostic equipment?",
+              description: "Yes, we use professional Mazda diagnostic tools to accurately troubleshoot engine codes, electrical faults, and routine maintenance."
+            },
+            {
+              title: "What areas do you serve for mobile visits?",
+              description: "We provide mobile Mazda servicing and diagnostics directly to your home or office throughout our regional service area."
+            }
+          ]}
+        />
+      </div>
+
+      <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
+        <ContactDarkFormCardTerminal
+          label="Ready to Start?"
+          title="Get an expert Mazda mobile mechanic today"
+          description="Professional mobile Mazda repairs and diagnostics delivered directly to your location."
+          itemsTitle="What happens next"
+          items={[
+            "Submit your vehicle details and location",
+            "We confirm your quote and arrival time",
+            "Our mobile mechanic arrives at your door"
+          ]}
+          note="Mobile service to your door"
+          topics={[
+            "Mobile Diagnostics",
+            "Routine Servicing",
+            "Brake & Engine Repairs",
+            "General Inquiry"
+          ]}
+          submitText="Book Now"
+          labels={{
+            name: "Full name",
+            role: "Mazda model & year",
+            phone: "Phone number",
+            email: "Email address",
+            company: "Location / postcode",
+            topic: "Service needed"
+          }}
+          placeholders={{
+            name: "Your name",
+            role: "e.g. Mazda 3 (2018)",
+            phone: "07700 900123",
+            email: "you@example.com",
+            company: "Your postcode",
+            topic: "Select service needed"
+          }}
+          successText="Thank you. Our mobile Mazda specialist will contact you shortly."
+          sendingText="Sending inquiry..."
+          errorText="Unable to send. Please call us directly."
+        />
+      </div>
+    </>
+  );
+}
