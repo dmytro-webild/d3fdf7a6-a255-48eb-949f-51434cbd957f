@@ -1,10 +1,9 @@
 "use client";
 
 import { useState, useId } from "react";
-import { motion, AnimatePresence, useMotionValue } from "motion/react";
-import { Search, CheckCircle2, Car, ShieldCheck, Wrench, Calendar, AlertCircle, RefreshCw } from "lucide-react";
-import FloatingModelScene from "@/components/kit/FloatingModelScene";
-import ExampleSportsCar from "@/components/models/ExampleSportsCar";
+import { motion, AnimatePresence } from "motion/react";
+import { Search, CheckCircle2, ShieldCheck, Wrench, Calendar, AlertCircle, RefreshCw } from "lucide-react";
+import Media from "@/components/kit/Media";
 import TerminalTitleSweep from "@/components/kit/TerminalTitleSweep";
 import { useSiteForm } from "@/components/kit/submitForm";
 
@@ -191,14 +190,6 @@ const PRESET_VEHICLES: Record<string, VehicleRecord> = {
   }
 };
 
-const CAR_PAINTS = [
-  { name: "Soul Red Crystal", hex: "rgb(180, 20, 30)", desc: "Signature Mazda tri-coat metallic red" },
-  { name: "Machine Grey", hex: "rgb(80, 85, 95)", desc: "High-density metallic finish" },
-  { name: "Jet Black", hex: "rgb(25, 25, 30)", desc: "Deep mica obsidian black" },
-  { name: "Snowflake White", hex: "rgb(235, 238, 242)", desc: "Multi-layer pearl white" },
-  { name: "Deep Crystal Blue", hex: "rgb(15, 35, 75)", desc: "Rich mica navy metallic" }
-];
-
 export default function BookingAndLookupSection() {
   const form = useSiteForm();
   const formId = useId();
@@ -211,16 +202,9 @@ export default function BookingAndLookupSection() {
   // State for Selected Services (IDs)
   const [selectedServices, setSelectedServices] = useState<string[]>(["interim-service", "dsr-update"]);
 
-  // State for 3D Paint Color
-  const [selectedPaint, setSelectedPaint] = useState(CAR_PAINTS[0]);
-
   // State for Booking Date / Time Slot
   const [bookingDate, setBookingDate] = useState("");
   const [bookingTime, setBookingTime] = useState("Morning");
-
-  // Motion values for 3D Canvas
-  const progress = useMotionValue(0.2);
-  const spin = useMotionValue(0.1);
 
   // Handle Vehicle Lookup search
   const handlePerformLookup = (regToSearch: string) => {
@@ -282,15 +266,15 @@ export default function BookingAndLookupSection() {
           </p>
         </div>
 
-        {/* 3D Car Visualizer Terminal Notch Banner */}
+        {/* Mazda Specialist Terminal Notch Banner */}
         <div className="relative mb-[clamp(3rem,6vw,5rem)] rounded-[calc(var(--radius-card)*0.85)] bg-deep text-deep-foreground p-[clamp(1.5rem,3.5vw,3rem)] shadow-2xl">
           <div aria-hidden="true" className="absolute bottom-[calc(100%-1px)] left-[16%] right-[16%] h-[0.875rem] bg-deep [clip-path:polygon(0.875rem_0,calc(100%-0.875rem)_0,100%_100%,0_100%)]" />
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
-            <div className="lg:col-span-5 space-y-4">
+            <div className="lg:col-span-5 space-y-5">
               <div className="inline-flex items-center gap-2 font-mono text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[var(--label-tracking)] text-accent">
-                <Car className="w-4 h-4 text-accent" />
-                <span>Interactive 3D Mazda Visualizer</span>
+                <Wrench className="w-4 h-4 text-accent" />
+                <span>Mobile Specialist Service</span>
               </div>
               <h3 className="text-[length:var(--text-h2)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] text-white">
                 Independent Mazda Mobile Specialist
@@ -299,60 +283,27 @@ export default function BookingAndLookupSection() {
                 We bring specialized OEM Mazda diagnostic equipment, genuine Skyactiv oils, brake systems, and Digital Service Record updates straight to your driveway.
               </p>
 
-              {/* Paint Finish Selector */}
-              <div className="pt-3 border-t border-white/15">
-                <span className="block font-mono text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] text-white/70 mb-3">
-                  Select 3D Vehicle Paint Finish:
-                </span>
-                <div className="flex flex-wrap gap-3 items-center">
-                  {CAR_PAINTS.map((paint) => (
-                    <button
-                      key={paint.name}
-                      type="button"
-                      onClick={() => setSelectedPaint(paint)}
-                      title={`${paint.name} - ${paint.desc}`}
-                      className={`w-9 h-9 rounded-full transition-transform flex items-center justify-center border-2 ${
-                        selectedPaint.name === paint.name
-                          ? "border-accent scale-110 shadow-[0_0_12px_var(--accent)]"
-                          : "border-white/30 hover:scale-105"
-                      }`}
-                      style={{ backgroundColor: paint.hex }}
-                    >
-                      {selectedPaint.name === paint.name && (
-                        <CheckCircle2 className="w-4 h-4 text-white drop-shadow-md" />
-                      )}
-                    </button>
-                  ))}
-                </div>
-                <p className="font-mono text-xs text-white/60 mt-2">
-                  Active Finish: <span className="text-accent font-semibold">{selectedPaint.name}</span>
-                </p>
+              <div className="pt-2">
+                <a
+                  href="#contact"
+                  className="btn-primary inline-flex items-center gap-2 px-6 py-3 min-h-[2.75rem] tracking-[0.1125rem]"
+                >
+                  <span className="btn-label">Get a Quote</span>
+                </a>
               </div>
             </div>
 
-            {/* 3D Stage Viewport */}
-            <div className="lg:col-span-7 h-[280px] sm:h-[340px] lg:h-[380px] relative rounded-[calc(var(--radius-card)*0.7)] bg-gradient-to-b from-black/50 to-black/90 border border-white/10 overflow-hidden flex items-center justify-center">
-              <FloatingModelScene
-                model={<ExampleSportsCar color={selectedPaint.hex} />}
-                progress={progress}
-                spin={spin}
-                started={true}
-                active={true}
-                reduce={false}
-                env="studio"
-                scale={1.05}
-                shadow={true}
-                reflect={true}
+            {/* Mechanic Photo Viewport */}
+            <div className="lg:col-span-7 h-[280px] sm:h-[340px] lg:h-[380px] relative rounded-[calc(var(--radius-card)*0.7)] border border-white/10 overflow-hidden shadow-lg">
+              <Media
+                src="photo://mechanic working on a mazda car engine"
+                alt="Mechanic working on a Mazda car engine"
+                className="size-full object-cover"
               />
-
-              <div className="absolute top-4 left-4 z-20 pointer-events-none bg-black/60 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/15 text-xs text-white/90 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
-                <span className="font-mono uppercase tracking-wider text-[11px]">3D Interactive Mazda Model</span>
-              </div>
-
-              <div className="absolute bottom-4 right-4 z-20 pointer-events-none bg-black/60 backdrop-blur-md px-3.5 py-2 rounded-[var(--radius-button)] border border-white/15 text-xs text-white/90 font-mono text-right">
-                <div className="text-accent font-bold text-sm">{searchedVehicle?.model || "MAZDA CX-5"}</div>
-                <div className="text-[11px] text-white/70">Genuine Mazda Specialist</div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute bottom-4 left-4 z-20 pointer-events-none bg-black/60 backdrop-blur-md px-3.5 py-2 rounded-[var(--radius-button)] border border-white/15 text-xs text-white/90 font-mono">
+                <div className="text-accent font-bold text-sm">Independent Mobile Specialist</div>
+                <div className="text-[11px] text-white/70">OEM Equipment & Genuine Mazda Parts</div>
               </div>
             </div>
           </div>
