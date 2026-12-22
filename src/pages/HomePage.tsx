@@ -50,7 +50,7 @@ export default function HomePage() {
               tagline: "Dealer-Level Electronic Diagnostics",
               description: "Full electronic OBD-II diagnostic scans, module adaptation, electronic fault-finding, and live sensor telemetry performed on-location with official Mazda diagnostic software.",
               badge: "Dealer Diagnostic Protocol",
-              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg?_wi=1",
               imageAlt: "Mazda electronic diagnostic scan in progress",
               highlights: ["Real-Time Sensor Telemetry", "ECU Fault Code Clearing", "On-Site Module Adaptation"],
               iconName: "Cpu"
@@ -60,7 +60,7 @@ export default function HomePage() {
               tagline: "100% Mazda Original Equipment",
               description: "We exclusively fit authentic Mazda Skyactiv filters, synthetic oils, spark plugs, belts, and factory brake pads to ensure optimum performance and complete vehicle warranty protection.",
               badge: "100% Genuine Mazda",
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg?_wi=1",
               imageAlt: "Genuine Mazda Skyactiv oil and parts replacement",
               highlights: ["Genuine Skyactiv Oils", "Preserves Warranty", "OEM Brakes & Filters"],
               iconName: "ShieldCheck"
@@ -103,7 +103,7 @@ export default function HomePage() {
               label: "Diagnostics",
               title: "Engine Diagnostics",
               description: "Full electronic scan and performance check delivered directly to your location.",
-              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg?_wi=2",
               imageAlt: "Focused manly woman is doing car diagnostic with computer help at auto service.",
               cta: {
                 text: "Book service",
@@ -114,7 +114,7 @@ export default function HomePage() {
               label: "Servicing",
               title: "Regular Servicing",
               description: "Manufacturer-spec interval service using genuine Mazda parts and approved oils.",
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg?_wi=2",
               imageAlt: "Car being taking care of in workshop",
               cta: {
                 text: "Book service",
