@@ -96,7 +96,10 @@ const CardWheelSlider = ({
   const go = useCallback((target: "prev" | "next" | number) => goRef.current(target), []);
   const [active, setActive] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
-  const [layout, setLayout] = useState({ width: 0, step: 18 });
+  const [layout, setLayout] = useState(() => ({
+    width: typeof window !== "undefined" ? window.innerWidth : 1024,
+    step: typeof window !== "undefined" && window.innerWidth < 768 ? 14 : 18,
+  }));
 
   useEffect(() => {
     const query = window.matchMedia("(max-width: 767px)");
@@ -107,7 +110,6 @@ const CardWheelSlider = ({
       clearTimeout(timer);
       timer = setTimeout(update, 200);
     };
-    update();
     window.addEventListener("resize", onResize);
     return () => {
       clearTimeout(timer);
@@ -222,7 +224,7 @@ const CardWheelSlider = ({
         gsap.set(controls, { autoAlpha: 0, y: 20 });
         gsap
           .timeline({
-            scrollTrigger: { trigger: container, start: introStart, toggleActions: "play none none none" },
+            scrollTrigger: { trigger: container, start: "top 95%", toggleActions: "play none none none" },
             defaults: { ease: "expo.out" },
             onComplete: () => {
               introPlayed.current = true;
@@ -236,9 +238,12 @@ const CardWheelSlider = ({
       } else {
         spread.value = 1;
         introPlayed.current = true;
+        gsap.set(cards, { autoAlpha: 1 });
+        gsap.set(controls, { autoAlpha: 1, y: 0 });
         render();
       }
 
+      ScrollTrigger.refresh();
       return () => draggable.kill();
     }, container);
 
@@ -297,7 +302,7 @@ const CardWheelSlider = ({
       aria-roledescription="carousel"
       aria-label={carouselLabel}
       className={cn(
-        "relative flex w-full flex-col items-center gap-8 overflow-hidden py-10 md:py-24 antialiased [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)] md:[mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent),linear-gradient(to_bottom,black_85%,transparent)] [mask-composite:intersect]",
+        "relative flex w-full flex-col items-center gap-8 py-8 md:py-20 antialiased [mask-image:linear-gradient(to_right,transparent_0%,black_6%,black_94%,transparent_100%)]",
         isDragging ? "cursor-grabbing" : "cursor-grab",
         className
       )}

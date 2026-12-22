@@ -114,7 +114,7 @@ const AboutCentredStatementLogos = ({
     <section
       aria-label={ariaLabel ?? title}
       className={cn(
-        "relative bg-background py-[var(--section-space)] text-foreground overflow-hidden",
+        "relative bg-background py-[var(--section-space)] text-foreground overflow-x-clip",
         className
       )}
     >
