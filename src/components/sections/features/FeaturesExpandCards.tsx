@@ -30,25 +30,25 @@ const DEFAULT_ITEMS: Card[] = [
     label: "Diagnostics",
     title: "OEC Diagnostics",
     description: "Official dealer-level electronic scan and fault code troubleshooting delivered directly to your location.",
-    imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg?_wi=1",
   },
   {
     label: "Servicing",
     title: "Genuine Parts",
     description: "Manufacturer-spec interval service using factory original Mazda parts and certified Skyactiv fluids.",
-    imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg?_wi=1",
   },
   {
     label: "Technology",
     title: "Skyactiv Tech",
     description: "Specialized tuning for Skyactiv engine, transmission and chassis dynamics.",
-    imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg?_wi=2",
   },
   {
     label: "Repairs",
     title: "Mobile Repairs",
     description: "On-site brake pad replacement, battery testing, wiring and mobile repairs brought to your door.",
-    imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26910.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26910.jpg?_wi=1",
   },
 ];
 

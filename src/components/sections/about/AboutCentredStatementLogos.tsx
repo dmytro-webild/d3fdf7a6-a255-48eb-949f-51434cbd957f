@@ -93,7 +93,7 @@ const AboutCentredStatementLogos = ({
         {
           title: "Skyactiv Tech",
           description: "Specialized tuning for Skyactiv engine, transmission & chassis dynamics.",
-          imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg",
+          imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg?_wi=1",
           badge: "03 / Technology",
         },
         {
