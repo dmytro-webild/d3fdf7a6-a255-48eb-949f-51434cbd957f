@@ -1,6 +1,7 @@
 import HeroSequenceTyped from "@/components/sections/hero/HeroSequenceTyped";
 import AboutCentredStatementLogos from "@/components/sections/about/AboutCentredStatementLogos";
 import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
+import BookingAndLookupSection from "@/components/sections/booking/BookingAndLookupSection";
 import MetricsNotchOdometer from "@/components/sections/metrics/MetricsNotchOdometer";
 import TestimonialNotchVideo from "@/components/sections/testimonial/TestimonialNotchVideo";
 import FaqLimeAccordion from "@/components/sections/faq/FaqLimeAccordion";
@@ -109,11 +110,15 @@ export default function HomePage() {
               imageAlt: "Composition with digital tablet and electrician work items",
               cta: {
                 text: "Book service",
-                href: "#contact"
+                href: "#booking"
               }
             }
           ]}
         />
+      </div>
+
+      <div id="booking" data-webild-section="BookingAndLookupSection" data-webild-section-id="BookingAndLookupSection-1" data-section="booking">
+        <BookingAndLookupSection />
       </div>
 
       <div id="metrics-notch-odometer" data-webild-section="MetricsNotchOdometer" data-webild-section-id="MetricsNotchOdometer-1" data-section="metrics-notch-odometer">
