@@ -26,27 +26,27 @@ const DEFAULT_MAP: Record<string, { description: string; imageSrc: string; badge
   "OEM Diagnostics": {
     badge: "01 / Diagnostics",
     description: "Official dealer-level Mazda electronic scan, module programming & fault clearing.",
-    imageSrc: "photo://mazda oem diagnostic computer scan",
+    imageSrc: "https://img.b2bpic.net/free-photo/auto-mechanic-checking-car_1303-14048.jpg",
   },
   "Genuine Parts": {
     badge: "02 / Components",
     description: "Factory original Mazda parts & certified Skyactiv oils for maximum longevity.",
-    imageSrc: "photo://genuine car spare parts mazda engine",
+    imageSrc: "https://img.b2bpic.net/free-photo/hands-mechanic-checking-car-parts_1170-1170.jpg",
   },
   "Skyactiv Tech": {
     badge: "03 / Technology",
     description: "Specialized tuning for Skyactiv engine, transmission & chassis dynamics.",
-    imageSrc: "photo://modern mazda skyactiv engine detail",
+    imageSrc: "https://img.b2bpic.net/free-photo/auto-mechanic-working-garage-repair-service_146671-18358.jpg",
   },
   "Mobile Repairs": {
     badge: "04 / Service",
     description: "Fully equipped mobile workshop delivering expert service straight to your door.",
-    imageSrc: "photo://mobile mechanic servicing car outside",
+    imageSrc: "https://img.b2bpic.net/free-photo/mechanic-working-laptop_1170-1583.jpg",
   },
   "Digital Record": {
     badge: "05 / DSR Update",
     description: "Official Mazda Digital Service Record entries to preserve full dealer warranty.",
-    imageSrc: "photo://digital tablet car service check record",
+    imageSrc: "https://img.b2bpic.net/free-photo/mechanics-repairing-car-workshop_329181-11791.jpg",
   },
 };
 
@@ -68,7 +68,7 @@ const AboutCentredStatementLogos = ({
         const fallback = DEFAULT_MAP[item.name] || {
           badge: `0${idx + 1} / Service`,
           description: "Professional mobile Mazda specialist service.",
-          imageSrc: "photo://mazda car mechanic repair",
+          imageSrc: "https://img.b2bpic.net/free-photo/man-woman-fixing-car-together_23-2148327530.jpg",
         };
         return {
           title: item.name,
@@ -81,31 +81,31 @@ const AboutCentredStatementLogos = ({
         {
           title: "OEM Diagnostics",
           description: "Official dealer-level Mazda electronic scan, module programming & fault clearing.",
-          imageSrc: "photo://mazda oem diagnostic computer scan",
+          imageSrc: "https://img.b2bpic.net/free-photo/happy-mechanic-working-laptop_1170-1547.jpg",
           badge: "01 / Diagnostics",
         },
         {
           title: "Genuine Parts",
           description: "Factory original Mazda parts & certified Skyactiv oils for maximum longevity.",
-          imageSrc: "photo://genuine car spare parts mazda engine",
+          imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-bonnet_1170-1498.jpg",
           badge: "02 / Components",
         },
         {
           title: "Skyactiv Tech",
           description: "Specialized tuning for Skyactiv engine, transmission & chassis dynamics.",
-          imageSrc: "photo://modern mazda skyactiv engine detail",
+          imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg",
           badge: "03 / Technology",
         },
         {
           title: "Mobile Repairs",
           description: "Fully equipped mobile workshop delivering expert service straight to your door.",
-          imageSrc: "photo://mobile mechanic servicing car outside",
+          imageSrc: "https://img.b2bpic.net/free-photo/african-american-car-mechanic-with-face-mask-examining-engine-breakdown-workshop_637285-8620.jpg",
           badge: "04 / Service",
         },
         {
           title: "Digital Record",
           description: "Official Mazda Digital Service Record entries to preserve full dealer warranty.",
-          imageSrc: "photo://digital tablet car service check record",
+          imageSrc: "https://img.b2bpic.net/free-photo/car-mechanic-with-tablet-near-car-work-clothes_1157-46144.jpg",
           badge: "05 / DSR Update",
         },
       ];
