@@ -55,11 +55,11 @@ interface CardWheelSliderProps {
 }
 
 const DEFAULT_ITEMS: CardWheelSliderItem[] = [
-  { title: "OEM Diagnostics", description: "Official Mazda digital diagnostics and fault code clearing.", imageSrc: "photo://mazda oem diagnostic computer scan" },
-  { title: "Genuine Parts", description: "Factory spec Mazda components and approved Skyactiv fluids.", imageSrc: "photo://genuine car spare parts mazda engine" },
-  { title: "Skyactiv Tech", description: "Specialized engine, transmission and chassis optimization.", imageSrc: "photo://modern mazda skyactiv engine detail" },
-  { title: "Mobile Repairs", description: "Complete workshop service delivered straight to your driveway.", imageSrc: "photo://mobile mechanic servicing car outside" },
-  { title: "Digital Record", description: "Official Mazda Digital Service Record updates for warranty compliance.", imageSrc: "photo://digital tablet car service check record" },
+  { title: "OEM Diagnostics", description: "Official Mazda digital diagnostics and fault code clearing.", imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1305.jpg" },
+  { title: "Genuine Parts", description: "Factory spec Mazda components and approved Skyactiv fluids.", imageSrc: "https://img.b2bpic.net/free-photo/gear-metal-wheels-isolated-white-background_93675-135486.jpg" },
+  { title: "Skyactiv Tech", description: "Specialized engine, transmission and chassis optimization.", imageSrc: "https://img.b2bpic.net/free-photo/car-engine_1373-569.jpg" },
+  { title: "Mobile Repairs", description: "Complete workshop service delivered straight to your driveway.", imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580612.jpg" },
+  { title: "Digital Record", description: "Official Mazda Digital Service Record updates for warranty compliance.", imageSrc: "https://img.b2bpic.net/free-photo/mechanic-using-digital-tablet_1170-1508.jpg" },
 ];
 
 const mod = (value: number, total: number) => ((value % total) + total) % total;
