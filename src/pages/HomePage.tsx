@@ -79,6 +79,14 @@ export default function HomePage() {
               badge: "Official Mazda Database",
               highlights: ["Mazda DSR Registry", "Protects Resale Value", "Full History Kept"],
               iconName: "FileCheck"
+            },
+            {
+              name: "Warranty Preserved",
+              tagline: "Block Exemption Compliant",
+              description: "Dealer-standard servicing and authentic Skyactiv components fully protect manufacturer warranty under EU Block Exemption regulations.",
+              badge: "Warranty Protection",
+              highlights: ["Block Exemption", "100% Legal Rights", "Manufacturer Spec"],
+              iconName: "Award"
             }
           ]}
         />
