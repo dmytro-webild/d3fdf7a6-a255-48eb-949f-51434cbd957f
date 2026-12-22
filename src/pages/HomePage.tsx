@@ -43,21 +43,51 @@ export default function HomePage() {
         <AboutCentredStatementLogos
           label="About MSMT"
           title="Independent Mazda Specialists with Years of Experience"
+          description="Equipped with dealer-level Mazda diagnostic software, genuine Skyactiv components, and official Digital Service Record logging delivered directly to your location."
           items={[
             {
-              name: "OEM Diagnostics"
+              name: "OEM Diagnostics",
+              tagline: "Dealer-Level Electronic Diagnostics",
+              description: "Full electronic OBD-II diagnostic scans, module adaptation, electronic fault-finding, and live sensor telemetry performed on-location with official Mazda diagnostic software.",
+              badge: "Dealer Diagnostic Protocol",
+              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
+              imageAlt: "Mazda electronic diagnostic scan in progress",
+              highlights: ["Real-Time Sensor Telemetry", "ECU Fault Code Clearing", "On-Site Module Adaptation"],
+              iconName: "Cpu"
             },
             {
-              name: "Genuine Parts"
+              name: "Genuine Parts",
+              tagline: "100% Mazda Original Equipment",
+              description: "We exclusively fit authentic Mazda Skyactiv filters, synthetic oils, spark plugs, belts, and factory brake pads to ensure optimum performance and complete vehicle warranty protection.",
+              badge: "100% Genuine Mazda",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
+              imageAlt: "Genuine Mazda Skyactiv oil and parts replacement",
+              highlights: ["Genuine Skyactiv Oils", "Preserves Warranty", "OEM Brakes & Filters"],
+              iconName: "ShieldCheck"
             },
             {
-              name: "Skyactiv Tech"
+              name: "Skyactiv Tech",
+              tagline: "Skyactiv Engine Specialist",
+              description: "Specialized tuning, DPF maintenance, and mechanical care for Skyactiv-G, Skyactiv-D, and e-Skyactiv-X engine platforms.",
+              badge: "G, D & X Architecture",
+              highlights: ["G, D & X Platforms", "DPF System Care", "Engine Calibration"],
+              iconName: "Zap"
             },
             {
-              name: "Mobile Repairs"
+              name: "Mobile Repairs",
+              tagline: "We Come Directly To You",
+              description: "Skip garage waiting rooms. Our fully equipped mobile unit brings dealership-grade tools and service to your home or office.",
+              badge: "Doorstep Convenience",
+              highlights: ["At Home or Work", "Zero Towing Needed", "Garage-Quality On-Site"],
+              iconName: "Wrench"
             },
             {
-              name: "Digital Record"
+              name: "Digital Record",
+              tagline: "Official Mazda DSR Logging",
+              description: "Every service is officially logged directly onto Mazda's central Digital Service Record portal to maintain full history and resale value.",
+              badge: "Official Mazda Database",
+              highlights: ["Mazda DSR Registry", "Protects Resale Value", "Full History Kept"],
+              iconName: "FileCheck"
             }
           ]}
         />
