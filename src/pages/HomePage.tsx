@@ -15,7 +15,7 @@ export default function HomePage() {
         brand="MSMT Independent Mazda Specialist"
       />
 
-      <div id="home" data-webild-section="MazdaCX5StudioHero" data-webild-section-id="MazdaCX5StudioHero-1" data-section="home" data-scene>
+      <div id="home" data-webild-section="MazdaCX5StudioHero" data-webild-section-id="MazdaCX5StudioHero-1" data-section="home" data-scene className="scroll-mt-28 lg:scroll-mt-36">
         <MazdaCX5StudioHero
           label="Expert Care"
           title="Mazda Specialist, Delivered to Your Door"
@@ -30,7 +30,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
+      <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about" className="scroll-mt-28 lg:scroll-mt-36">
         <AboutCentredStatementLogos
           label="About MSMT"
           title="Independent Mazda Specialists with Years of Experience"
@@ -84,7 +84,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
+      <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery className="scroll-mt-28 lg:scroll-mt-36">
         <FeaturesExpandCards
           label="Our Services"
           title="Comprehensive Mazda Solutions"
@@ -138,11 +138,11 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="booking" data-webild-section="BookingAndLookupSection" data-webild-section-id="BookingAndLookupSection-1" data-section="booking">
+      <div id="booking" data-webild-section="BookingAndLookupSection" data-webild-section-id="BookingAndLookupSection-1" data-section="booking" className="scroll-mt-28 lg:scroll-mt-36">
         <BookingAndLookupSection />
       </div>
 
-      <div id="metrics-notch-odometer" data-webild-section="MetricsNotchOdometer" data-webild-section-id="MetricsNotchOdometer-1" data-section="metrics-notch-odometer">
+      <div id="metrics-notch-odometer" data-webild-section="MetricsNotchOdometer" data-webild-section-id="MetricsNotchOdometer-1" data-section="metrics-notch-odometer" className="scroll-mt-28 lg:scroll-mt-36">
         <MetricsNotchOdometer
           label="Our Impact"
           title="Trusted by Local Drivers"
@@ -168,7 +168,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonial-notch-video-1" data-webild-section="TestimonialNotchVideo" data-webild-section-id="TestimonialNotchVideo-1" data-section="testimonial-notch-video-1">
+      <div id="testimonial-notch-video-1" data-webild-section="TestimonialNotchVideo" data-webild-section-id="TestimonialNotchVideo-1" data-section="testimonial-notch-video-1" className="scroll-mt-28 lg:scroll-mt-36">
         <TestimonialNotchVideo
           label="Customer Voice"
           quote="The mobile service saved me a day at the dealership. Fantastic results."
@@ -181,7 +181,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
+      <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1" className="scroll-mt-28 lg:scroll-mt-36">
         <FaqLimeAccordion
           label="Common Questions"
           title="Everything You Need to Know"
@@ -217,7 +217,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
+      <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact" className="scroll-mt-28 lg:scroll-mt-36">
         <ContactDarkFormCardTerminal
           label="Ready to Start?"
           title="Get an expert Mazda mobile mechanic today"
