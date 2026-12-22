@@ -1,4 +1,4 @@
-import HeroSequenceTyped from "@/components/sections/hero/HeroSequenceTyped";
+import MazdaCX5StudioHero from "@/components/sections/hero/MazdaCX5StudioHero";
 import AboutCentredStatementLogos from "@/components/sections/about/AboutCentredStatementLogos";
 import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
 import BookingAndLookupSection from "@/components/sections/booking/BookingAndLookupSection";
@@ -15,55 +15,84 @@ export default function HomePage() {
         brand="MSMT Independent Mazda Specialist"
       />
 
-      <div id="home" data-webild-section="HeroSequenceTyped" data-webild-section-id="HeroSequenceTyped-1" data-section="home" data-scene>
-        <HeroSequenceTyped
+      <div id="home" data-webild-section="MazdaCX5StudioHero" data-webild-section-id="MazdaCX5StudioHero-1" data-section="home" data-scene className="scroll-mt-28 lg:scroll-mt-36">
+        <MazdaCX5StudioHero
           label="Expert Care"
           title="Mazda Specialist, Delivered to Your Door"
-          lines={[
-            "Mobile Mazda repairs.",
-            "Expert fault finding.",
-            "Service at your door."
-          ]}
           primaryButton={{
             text: "Book an Appointment",
-            href: "#contact"
+            href: "#booking"
           }}
           secondaryButton={{
             text: "Call Now",
             href: "tel:+447911123456"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/mechanic-working-shop-car_23-2150169958.jpg"
-          imageAlt="mechanic cleaning engine cover"
-          introDelay={2.1}
-          scrollHint="Scroll to explore"
         />
       </div>
 
-      <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about">
+      <div id="about" data-webild-section="AboutCentredStatementLogos" data-webild-section-id="AboutCentredStatementLogos-1" data-section="about" className="scroll-mt-28 lg:scroll-mt-36">
         <AboutCentredStatementLogos
           label="About MSMT"
           title="Independent Mazda Specialists with Years of Experience"
+          description="Equipped with dealer-level Mazda diagnostic software, genuine Skyactiv components, and official Digital Service Record logging delivered directly to your location."
           items={[
             {
-              name: "OEM Diagnostics"
+              name: "OEM Diagnostics",
+              tagline: "Dealer-Level Electronic Diagnostics",
+              description: "Full electronic OBD-II diagnostic scans, module adaptation, electronic fault-finding, and live sensor telemetry performed on-location with official Mazda diagnostic software.",
+              badge: "Dealer Diagnostic Protocol",
+              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg?_wi=1",
+              imageAlt: "Mazda electronic diagnostic scan in progress",
+              highlights: ["Real-Time Sensor Telemetry", "ECU Fault Code Clearing", "On-Site Module Adaptation"],
+              iconName: "Cpu"
             },
             {
-              name: "Genuine Parts"
+              name: "Genuine Parts",
+              tagline: "100% Mazda Original Equipment",
+              description: "We exclusively fit authentic Mazda Skyactiv filters, synthetic oils, spark plugs, belts, and factory brake pads to ensure optimum performance and complete vehicle warranty protection.",
+              badge: "100% Genuine Mazda",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg?_wi=1",
+              imageAlt: "Genuine Mazda Skyactiv oil and parts replacement",
+              highlights: ["Genuine Skyactiv Oils", "Preserves Warranty", "OEM Brakes & Filters"],
+              iconName: "ShieldCheck"
             },
             {
-              name: "Skyactiv Tech"
+              name: "Skyactiv Tech",
+              tagline: "Skyactiv Engine Specialist",
+              description: "Specialized tuning, DPF maintenance, and mechanical care for Skyactiv-G, Skyactiv-D, and e-Skyactiv-X engine platforms.",
+              badge: "G, D & X Architecture",
+              highlights: ["G, D & X Platforms", "DPF System Care", "Engine Calibration"],
+              iconName: "Zap"
             },
             {
-              name: "Mobile Repairs"
+              name: "Mobile Repairs",
+              tagline: "We Come Directly To You",
+              description: "Skip garage waiting rooms. Our fully equipped mobile unit brings dealership-grade tools and service to your home or office.",
+              badge: "Doorstep Convenience",
+              highlights: ["At Home or Work", "Zero Towing Needed", "Garage-Quality On-Site"],
+              iconName: "Wrench"
             },
             {
-              name: "Digital Record"
+              name: "Digital Record",
+              tagline: "Official Mazda DSR Logging",
+              description: "Every service is officially logged directly onto Mazda's central Digital Service Record portal to maintain full history and resale value.",
+              badge: "Official Mazda Database",
+              highlights: ["Mazda DSR Registry", "Protects Resale Value", "Full History Kept"],
+              iconName: "FileCheck"
+            },
+            {
+              name: "Warranty Preserved",
+              tagline: "Block Exemption Compliant",
+              description: "Dealer-standard servicing and authentic Skyactiv components fully protect manufacturer warranty under EU Block Exemption regulations.",
+              badge: "Warranty Protection",
+              highlights: ["Block Exemption", "100% Legal Rights", "Manufacturer Spec"],
+              iconName: "Award"
             }
           ]}
         />
       </div>
 
-      <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery>
+      <div id="platform" data-webild-section="FeaturesExpandCards" data-webild-section-id="FeaturesExpandCards-1" data-section="platform" data-gallery className="scroll-mt-28 lg:scroll-mt-36">
         <FeaturesExpandCards
           label="Our Services"
           title="Comprehensive Mazda Solutions"
@@ -73,7 +102,7 @@ export default function HomePage() {
               label: "Diagnostics",
               title: "Engine Diagnostics",
               description: "Full electronic scan and performance check delivered directly to your location.",
-              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg?_wi=2",
               imageAlt: "Focused manly woman is doing car diagnostic with computer help at auto service.",
               cta: {
                 text: "Book service",
@@ -84,7 +113,7 @@ export default function HomePage() {
               label: "Servicing",
               title: "Regular Servicing",
               description: "Manufacturer-spec interval service using genuine Mazda parts and approved oils.",
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg?_wi=2",
               imageAlt: "Car being taking care of in workshop",
               cta: {
                 text: "Book service",
@@ -117,11 +146,11 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="booking" data-webild-section="BookingAndLookupSection" data-webild-section-id="BookingAndLookupSection-1" data-section="booking">
+      <div id="booking" data-webild-section="BookingAndLookupSection" data-webild-section-id="BookingAndLookupSection-1" data-section="booking" className="scroll-mt-28 lg:scroll-mt-36">
         <BookingAndLookupSection />
       </div>
 
-      <div id="metrics-notch-odometer" data-webild-section="MetricsNotchOdometer" data-webild-section-id="MetricsNotchOdometer-1" data-section="metrics-notch-odometer">
+      <div id="metrics-notch-odometer" data-webild-section="MetricsNotchOdometer" data-webild-section-id="MetricsNotchOdometer-1" data-section="metrics-notch-odometer" className="scroll-mt-28 lg:scroll-mt-36">
         <MetricsNotchOdometer
           label="Our Impact"
           title="Trusted by Local Drivers"
@@ -147,7 +176,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonial-notch-video-1" data-webild-section="TestimonialNotchVideo" data-webild-section-id="TestimonialNotchVideo-1" data-section="testimonial-notch-video-1">
+      <div id="testimonial-notch-video-1" data-webild-section="TestimonialNotchVideo" data-webild-section-id="TestimonialNotchVideo-1" data-section="testimonial-notch-video-1" className="scroll-mt-28 lg:scroll-mt-36">
         <TestimonialNotchVideo
           label="Customer Voice"
           quote="The mobile service saved me a day at the dealership. Fantastic results."
@@ -160,7 +189,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1">
+      <div id="faq-lime-accordion-1" data-webild-section="FaqLimeAccordion" data-webild-section-id="FaqLimeAccordion-1" data-section="faq-lime-accordion-1" className="scroll-mt-28 lg:scroll-mt-36">
         <FaqLimeAccordion
           label="Common Questions"
           title="Everything You Need to Know"
@@ -196,7 +225,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact">
+      <div id="contact" data-webild-section="ContactDarkFormCardTerminal" data-webild-section-id="ContactDarkFormCardTerminal-1" data-section="contact" className="scroll-mt-28 lg:scroll-mt-36">
         <ContactDarkFormCardTerminal
           label="Ready to Start?"
           title="Get an expert Mazda mobile mechanic today"
