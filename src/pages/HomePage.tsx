@@ -71,10 +71,10 @@ export default function HomePage() {
           items={[
             {
               label: "Diagnostics",
-              title: "Engine Diagnostics",
-              description: "Full electronic scan and performance check delivered directly to your location.",
+              title: "OEC Diagnostics",
+              description: "Official dealer-level electronic scan and performance check delivered directly to your location.",
               imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
-              imageAlt: "Focused manly woman is doing car diagnostic with computer help at auto service.",
+              imageAlt: "Car diagnostic with computer help at auto service",
               cta: {
                 text: "Book service",
                 href: "#contact"
@@ -82,8 +82,8 @@ export default function HomePage() {
             },
             {
               label: "Servicing",
-              title: "Regular Servicing",
-              description: "Manufacturer-spec interval service using genuine Mazda parts and approved oils.",
+              title: "Genuine Parts",
+              description: "Manufacturer-spec interval service using genuine Mazda OEM parts and certified oils.",
               imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
               imageAlt: "Car being taking care of in workshop",
               cta: {
@@ -92,22 +92,22 @@ export default function HomePage() {
               }
             },
             {
-              label: "Brakes",
-              title: "Brake Systems",
-              description: "Expert pad replacement, disc fitting, and complete brake fluid service on-site.",
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26910.jpg",
-              imageAlt: "Mechanic changing brake discs in car service",
+              label: "Technology",
+              title: "Skyactiv Tech",
+              description: "Specialized engine, transmission and chassis optimization for Skyactiv technology.",
+              imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg",
+              imageAlt: "Mechanic repairing Skyactiv engine",
               cta: {
                 text: "Book service",
                 href: "#contact"
               }
             },
             {
-              label: "Electrical",
-              title: "Electrical Repairs",
-              description: "Advanced electronic fault finding, battery testing, and wiring troubleshooting.",
-              imageSrc: "https://img.b2bpic.net/free-photo/composition-with-digital-tablet-electrician-work-items_169016-24255.jpg",
-              imageAlt: "Composition with digital tablet and electrician work items",
+              label: "Repairs",
+              title: "Mobile Repairs",
+              description: "On-site brake pad replacement, battery testing, wiring and mobile repairs brought to your door.",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26910.jpg",
+              imageAlt: "Mechanic changing brake discs in car service",
               cta: {
                 text: "Book service",
                 href: "#booking"
