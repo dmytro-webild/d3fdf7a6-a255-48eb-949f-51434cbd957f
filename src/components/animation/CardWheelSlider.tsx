@@ -1,6 +1,6 @@
-/* eslint-disable react-hooks/refs */
 "use client";
 
+/* eslint-disable react-hooks/refs */
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
