@@ -296,8 +296,8 @@ export default function BookingAndLookupSection() {
             {/* Mechanic Photo Viewport */}
             <div className="lg:col-span-7 h-[280px] sm:h-[340px] lg:h-[380px] relative rounded-[calc(var(--radius-card)*0.7)] border border-white/10 overflow-hidden shadow-lg">
               <Media
-                src="photo://mechanic working on a mazda car engine"
-                alt="Mechanic working on a Mazda car engine"
+                src="https://img.b2bpic.net/free-photo/mechanic-using-laptop_1170-1148.jpg"
+                alt="Mechanic using laptop"
                 className="size-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
