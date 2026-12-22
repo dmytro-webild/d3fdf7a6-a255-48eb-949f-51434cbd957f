@@ -1,4 +1,4 @@
-import HeroSequenceTyped from "@/components/sections/hero/HeroSequenceTyped";
+import MazdaCX5StudioHero from "@/components/sections/hero/MazdaCX5StudioHero";
 import AboutCentredStatementLogos from "@/components/sections/about/AboutCentredStatementLogos";
 import FeaturesExpandCards from "@/components/sections/features/FeaturesExpandCards";
 import BookingAndLookupSection from "@/components/sections/booking/BookingAndLookupSection";
@@ -15,27 +15,18 @@ export default function HomePage() {
         brand="MSMT Independent Mazda Specialist"
       />
 
-      <div id="home" data-webild-section="HeroSequenceTyped" data-webild-section-id="HeroSequenceTyped-1" data-section="home" data-scene>
-        <HeroSequenceTyped
+      <div id="home" data-webild-section="MazdaCX5StudioHero" data-webild-section-id="MazdaCX5StudioHero-1" data-section="home" data-scene>
+        <MazdaCX5StudioHero
           label="Expert Care"
           title="Mazda Specialist, Delivered to Your Door"
-          lines={[
-            "Mobile Mazda repairs.",
-            "Expert fault finding.",
-            "Service at your door."
-          ]}
           primaryButton={{
             text: "Book an Appointment",
-            href: "#contact"
+            href: "#booking"
           }}
           secondaryButton={{
             text: "Call Now",
             href: "tel:+447911123456"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/mechanic-working-shop-car_23-2150169958.jpg"
-          imageAlt="mechanic cleaning engine cover"
-          introDelay={2.1}
-          scrollHint="Scroll to explore"
         />
       </div>
 

@@ -834,41 +834,41 @@ export default function BookingAndLookupSection() {
                     className="p-4 rounded-[calc(var(--radius-card)*0.6)] bg-deep text-deep-foreground border border-border/30 space-y-3 shadow-md"
                   >
                     <div className="flex items-center justify-between border-b border-white/10 pb-3">
-                      <div className="flex items-center gap-2">
-                        <span className="bg-[gold] text-black font-mono font-bold px-2 py-0.5 rounded text-xs shadow-sm">
+                      <div className="flex items-center gap-2.5">
+                        <span className="bg-[gold] text-black font-mono font-bold px-2.5 py-1 rounded text-sm shadow-sm">
                           {searchedVehicle.reg}
                         </span>
-                        <span className="font-semibold text-white text-sm [font-family:var(--font-heading)]">
+                        <span className="font-semibold text-white text-base sm:text-lg [font-family:var(--font-heading)]">
                           {searchedVehicle.make} {searchedVehicle.model}
                         </span>
                       </div>
-                      <span className="text-xs bg-emerald-500/20 text-emerald-300 font-mono px-2 py-0.5 rounded border border-emerald-500/30">
+                      <span className="text-sm bg-emerald-500/20 text-emerald-300 font-mono px-2.5 py-1 rounded border border-emerald-500/30 font-semibold">
                         {searchedVehicle.motStatus} MOT
                       </span>
                     </div>
 
-                    <div className="grid grid-cols-2 gap-2 text-xs">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-base">
                       <div>
-                        <span className="block text-white/50 font-mono">Specification:</span>
-                        <span className="text-white/90 font-medium">{searchedVehicle.variant}</span>
+                        <span className="block text-white/70 font-mono text-sm uppercase tracking-wider font-semibold">Specification:</span>
+                        <span className="text-white font-bold text-base sm:text-lg">{searchedVehicle.variant}</span>
                       </div>
                       <div>
-                        <span className="block text-white/50 font-mono">Engine & Fuel:</span>
-                        <span className="text-white/90 font-medium">{searchedVehicle.engine} ({searchedVehicle.fuel})</span>
+                        <span className="block text-white/70 font-mono text-sm uppercase tracking-wider font-semibold">Engine & Fuel:</span>
+                        <span className="text-white font-bold text-base sm:text-lg">{searchedVehicle.engine} ({searchedVehicle.fuel})</span>
                       </div>
                       <div>
-                        <span className="block text-white/50 font-mono">Transmission:</span>
-                        <span className="text-white/90 font-medium">{searchedVehicle.transmission}</span>
+                        <span className="block text-white/70 font-mono text-sm uppercase tracking-wider font-semibold">Transmission:</span>
+                        <span className="text-white font-bold text-base sm:text-lg">{searchedVehicle.transmission}</span>
                       </div>
                       <div>
-                        <span className="block text-white/50 font-mono">MOT Status:</span>
-                        <span className="text-white/90 font-medium">{searchedVehicle.motStatus}</span>
+                        <span className="block text-white/70 font-mono text-sm uppercase tracking-wider font-semibold">MOT Status:</span>
+                        <span className="text-white font-bold text-base sm:text-lg">{searchedVehicle.motStatus}</span>
                       </div>
                     </div>
 
-                    <div className="pt-2 border-t border-white/10 flex items-center justify-between text-xs">
-                      <div className="flex items-center gap-1.5 text-accent font-mono text-[11px]">
-                        <ShieldCheck className="w-3.5 h-3.5" />
+                    <div className="pt-3 border-t border-white/10 flex items-center justify-between text-base">
+                      <div className="flex items-center gap-2 text-accent font-mono text-sm sm:text-base font-semibold">
+                        <ShieldCheck className="w-4.5 h-4.5" />
                         <span>{searchedVehicle.dsrStatus}</span>
                       </div>
                       <button
@@ -882,7 +882,7 @@ export default function BookingAndLookupSection() {
                             );
                           }
                         }}
-                        className="text-[11px] text-accent hover:underline font-mono font-semibold"
+                        className="text-sm sm:text-base text-accent hover:underline font-mono font-bold"
                       >
                         + Add Recommended Service
                       </button>
@@ -940,23 +940,23 @@ export default function BookingAndLookupSection() {
               </div>
 
               {/* Service Cards Grid with Rich Hover Effects */}
-              <div className="space-y-3 max-h-[520px] overflow-y-auto pr-1">
+              <div className="space-y-3.5 max-h-[560px] overflow-y-auto pr-1">
                 {MAZDA_SERVICES.map((service) => {
                   const isSelected = selectedServices.includes(service.id);
                   return (
                     <div
                       key={service.id}
                       onClick={() => toggleService(service.id)}
-                      className={`p-4 rounded-[calc(var(--radius-card)*0.6)] border cursor-pointer transition-all duration-300 transform hover:-translate-y-0.5 ${
+                      className={`p-4 sm:p-5 rounded-[calc(var(--radius-card)*0.6)] border cursor-pointer transition-all duration-300 transform hover:-translate-y-0.5 ${
                         isSelected
                           ? "bg-background border-accent shadow-md ring-1 ring-accent"
                           : "bg-background/60 border-border hover:border-accent/60 hover:shadow-sm"
                       }`}
                     >
                       <div className="flex items-start justify-between gap-4">
-                        <div className="flex items-start gap-3">
+                        <div className="flex items-start gap-3.5">
                           <div
-                            className={`w-5 h-5 rounded border mt-0.5 flex items-center justify-center transition-colors ${
+                            className={`w-6 h-6 rounded border mt-0.5 flex items-center justify-center transition-colors shrink-0 ${
                               isSelected
                                 ? "bg-accent border-accent text-accent-foreground"
                                 : "border-muted-foreground/40 bg-background"
@@ -965,24 +965,24 @@ export default function BookingAndLookupSection() {
                             {isSelected && <CheckCircle2 className="w-4 h-4 stroke-[3]" />}
                           </div>
                           <div>
-                            <div className="flex items-center gap-2">
-                              <h4 className="font-semibold text-foreground text-sm [font-family:var(--font-heading)]">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <h4 className="font-bold text-foreground text-lg sm:text-xl [font-family:var(--font-heading)]">
                                 {service.name}
                               </h4>
                               {service.popular && (
-                                <span className="px-2 py-0.5 rounded-full bg-accent/20 text-foreground font-mono text-[10px] uppercase tracking-wider font-semibold">
+                                <span className="px-2.5 py-0.5 rounded-full bg-accent/20 text-foreground font-mono text-xs uppercase tracking-wider font-semibold">
                                   Popular
                                 </span>
                               )}
                             </div>
-                            <p className="text-xs text-muted-foreground mt-1 leading-normal">
+                            <p className="text-base text-muted-foreground mt-1.5 leading-relaxed font-normal">
                               {service.description}
                             </p>
 
-                            <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-muted-foreground font-mono">
+                            <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-sm sm:text-base text-muted-foreground font-mono">
                               {service.included.slice(0, 3).map((item, idx) => (
-                                <span key={idx} className="flex items-center gap-1">
-                                  <span className="w-1 h-1 rounded-full bg-accent" />
+                                <span key={idx} className="flex items-center gap-1.5 font-medium text-foreground/90">
+                                  <span className="w-1.5 h-1.5 rounded-full bg-accent" />
                                   {item}
                                 </span>
                               ))}
@@ -991,10 +991,10 @@ export default function BookingAndLookupSection() {
                         </div>
 
                         <div className="text-right shrink-0">
-                          <span className="block text-xs font-semibold text-accent font-mono">
+                          <span className="block text-sm sm:text-base font-bold text-accent font-mono">
                             Select Service
                           </span>
-                          <span className="block text-[11px] text-muted-foreground font-mono">
+                          <span className="block text-xs sm:text-sm text-muted-foreground font-mono mt-0.5">
                             {service.duration}
                           </span>
                         </div>
