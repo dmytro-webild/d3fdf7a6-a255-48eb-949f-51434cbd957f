@@ -271,14 +271,14 @@ export default function BookingAndLookupSection() {
         {/* Section Header */}
         <div className="mx-auto flex max-w-[58rem] flex-col items-center text-center mb-[clamp(2.5rem,5vw,4rem)]">
           <p className="text-[length:var(--text-body-lg)] leading-[1.3] text-muted-foreground">
-            Vehicle Lookup & Service Booking
+            
           </p>
           <TerminalTitleSweep
-            text="Mazda Vehicle Lookup & Service Booking"
+            text="Service Booking"
             className="mt-[clamp(0.75rem,1.4vw,1.25rem)] max-w-[18em] text-balance text-[length:var(--text-h1)] leading-none tracking-[-0.05em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
           />
           <p className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[40rem] text-pretty text-[length:var(--text-body)] leading-[1.45] tracking-[0.02em] text-muted-foreground">
-            Inspect Mazda specs with our vehicle lookup feature, select required mobile services, view 3D vehicle effects, and schedule an expert visit to your location.
+            Select required mobile services and schedule an expert visit to your location.
           </p>
         </div>
 
@@ -369,10 +369,10 @@ export default function BookingAndLookupSection() {
                 <span>Vehicle Lookup</span>
               </div>
               <h3 className="text-[length:var(--text-h3)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] mb-2">
-                Check Vehicle Specs & DSR
+                
               </h3>
               <p className="text-[length:var(--text-body)] text-muted-foreground mb-4 leading-relaxed">
-                Enter your registration to look up vehicle specifications, engine details, MOT status, and Digital Service Record logging.
+                Enter your registration
               </p>
 
               {/* Lookup Form */}
