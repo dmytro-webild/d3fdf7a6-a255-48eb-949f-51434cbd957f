@@ -73,7 +73,7 @@ export default function HomePage() {
               label: "Diagnostics",
               title: "OEC Diagnostics",
               description: "Official dealer-level electronic scan and performance check delivered directly to your location.",
-              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/focused-manly-woman-is-doing-car-diagnostic-with-computer-help-auto-service_613910-17106.jpg?_wi=2",
               imageAlt: "Car diagnostic with computer help at auto service",
               cta: {
                 text: "Book service",
@@ -84,7 +84,7 @@ export default function HomePage() {
               label: "Servicing",
               title: "Genuine Parts",
               description: "Manufacturer-spec interval service using genuine Mazda OEM parts and certified oils.",
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580564.jpg?_wi=2",
               imageAlt: "Car being taking care of in workshop",
               cta: {
                 text: "Book service",
@@ -95,7 +95,7 @@ export default function HomePage() {
               label: "Technology",
               title: "Skyactiv Tech",
               description: "Specialized engine, transmission and chassis optimization for Skyactiv technology.",
-              imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/bearded-mechanic-specialist-repairs-car-engine-which-is-raised-hydraulic-lift-garage-service-station_613910-4877.jpg?_wi=3",
               imageAlt: "Mechanic repairing Skyactiv engine",
               cta: {
                 text: "Book service",
@@ -106,7 +106,7 @@ export default function HomePage() {
               label: "Repairs",
               title: "Mobile Repairs",
               description: "On-site brake pad replacement, battery testing, wiring and mobile repairs brought to your door.",
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26910.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-changing-brake-discs-car-service_1303-26910.jpg?_wi=2",
               imageAlt: "Mechanic changing brake discs in car service",
               cta: {
                 text: "Book service",
